@@ -1,0 +1,79 @@
+---
+layout: default
+title: Квартира посуточно Парковая 25
+handle: parkovaya25
+address: "с. Акташ, ул. Парковая, 25, Республика Алтай Улаганский район"
+phone: "+7 (913) 694-52-68"
+phone_clean: "79136945268"
+map_embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2212.0!2d86.9868!3d49.2995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x42def2c1a0b2b0b1%3A0x2c3c1b1c1b1c1b1c!2sAktash%2C+Ultra+St%2C+25%2C+Aktash%2C+Ulagan+District%2C+Altai+Republic%2C+649516!5e0!3m2!1sru!2sru!4v1700000000000!5m2!1sru!2sru"
+photos:
+  - "/parkovaya25/images/park25.jpg"
+  - "/parkovaya25/images/badroom1.jpg"
+  - "/parkovaya25/images/badroom2.jpg"
+  - "/parkovaya25/images/badroom3.jpg"
+  - "/parkovaya25/images/bathroom.jpg"
+  - "/parkovaya25/images/kitchen.jpg"
+hero_image: "/parkovaya25/images/park25.jpg"
+---
+
+<section class="place-hero">
+    <div class="place-hero-bg" style="background-image: url('{{ page.hero_image | relative_url }}');"></div>
+    <div class="place-hero-overlay"></div>
+    <div class="place-hero-content">
+        <h1>{{ page.title }}</h1>
+        <p class="place-hero-subtitle">
+            <svg class="icon icon-location" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            {{ page.address }}
+        </p>
+        <a href="tel:{{ page.phone_clean }}" class="place-hero-phone">
+            <svg class="icon icon-phone" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            {{ page.phone }}
+        </a>
+    </div>
+</section>
+
+<section class="place-details">
+    <div class="container">
+        <div class="place-description">
+            {{ page.description }}
+        </div>
+
+        {% if page.photos and page.photos.size > 0 %}
+        <div class="place-gallery" id="gallery">
+            <h2>Фотографии</h2>
+            <div class="gallery-grid">
+                {% for img in page.photos %}
+                <a href="{{ img | relative_url }}" data-fancybox="gallery" data-caption="{{ page.title }} — фото {{ forloop.index }}">
+                    <img src="{{ img | relative_url }}" alt="{{ page.title }} — фото {{ forloop.index }}" loading="lazy">
+                </a>
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
+
+        <div class="place-booking" id="booking">
+            <h2>Календарь занятости</h2>
+            <p class="booking-hint">Выберите даты для проверки доступности:</p>
+            <div id="calendar"></div>
+        </div>
+
+        <div class="place-map" id="map">
+            <h2>Как добраться</h2>
+            <div class="map-container">
+                <iframe
+                    src="{{ page.map_embed | default: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2206.7!2d87.0!3d49.3!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s49.3!4v1234567890' }}"
+                    width="100%"
+                    height="450"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <p class="map-address">
+                <svg class="icon icon-location" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                {{ page.address }}
+            </p>
+        </div>
+    </div>
+</section>

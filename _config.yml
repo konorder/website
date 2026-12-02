@@ -1,0 +1,23 @@
+# Jekyll configuration for guest houses site
+title: "Гостевые дома и достопримечательности"
+description: "Посуточная аренда гостевых домов и экскурсии по с. Акташ"
+baseurl: ""
+url: ""
+timezone: Asia/Novosibirsk
+locale: ru_RU
+
+# Build settings
+markdown: kramdown
+
+# Google Calendar ID
+google_calendar_id: "ru.russian#holiday@group.v.calendar.google.com"
+
+# Sass settings
+sass:
+  sass_dir: assets/css
+  style: compressed
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

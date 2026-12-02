@@ -1,0 +1,6 @@
+- name: "Главная"
+  url: "/"
+- name: "Парковая 25"
+  url: "/parkovaya25/"
+- name: "Музей"
+  url: "/museum/"

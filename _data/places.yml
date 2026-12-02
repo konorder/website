@@ -1,0 +1,17 @@
+- title: "Квартира посуточно Парковая 25"
+  handle: parkovaya25
+  url: "/parkovaya25/"
+  image: "/parkovaya25/images/park25.jpg"
+  featured: true
+  address: "с. Акташ, ул. Парковая, 25, Республика Алтай Улаганский район"
+  price: "от 5 000 ₽/сутки"
+  short_desc: "Благоустроенная квартира на 6-8 мест с всеми удобствами в центре с. Акташ"
+
+- title: "Музей сувениров и национальной одежды"
+  handle: museum
+  url: "/museum/"
+  image: "/parkovaya25/images/park25.jpg"
+  featured: false
+  address: "с. Акташ, усадьба семьи Оминых"
+  price: "Экскурсии по договорённости"
+  short_desc: "Частный музей алтайского быта, резьбы по дереву и национальных костюмов"

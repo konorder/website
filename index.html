@@ -1,0 +1,88 @@
+---
+layout: default
+title: Главная
+---
+
+<section class="hero">
+    <div class="hero-overlay">
+        <div class="hero-content">
+            <h1>Гостевые дома с. Акташ</h1>
+            <p>Комфортное размещение и увлекательные экскурсии в сердце Горного Алтая</p>
+            <a href="#places" class="btn btn-primary">Смотреть варианты</a>
+        </div>
+    </div>
+</section>
+
+<section id="places" class="places-section">
+    <div class="container">
+        <h2 class="section-title">Наши объекты</h2>
+        <div class="places-grid">
+            {% for place in site.data.places %}
+            <article class="place-card">
+                <div class="place-card-image">
+                    <img src="{{ place.image | relative_url }}" alt="{{ place.title }}" loading="lazy" onerror="this.style.display='none'">
+                    {% if place.featured %}
+                    <span class="badge-featured">Рекомендуем</span>
+                    {% endif %}
+                </div>
+                <div class="place-card-content">
+                    <h3>{{ place.title }}</h3>
+                    <p class="place-card-address">
+                        <svg class="icon icon-location" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        {{ place.address }}
+                    </p>
+                    <p class="place-card-desc">{{ place.short_desc }}</p>
+                    <div class="place-card-footer">
+                        <span class="place-card-price">{{ place.price }}</span>
+                        <a href="{{ place.url | relative_url }}" class="btn btn-secondary">Подробнее</a>
+                    </div>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="features-section">
+    <div class="container">
+        <h2 class="section-title">Почему выбирают нас</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🏔️</div>
+                <h3>Уникальная локация</h3>
+                <p>с. Акташ — ворота в Улаганский район с потрясающими видами на горы и реки</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛏️</div>
+                <h3>Комфорт</h3>
+                <p>Все удобства для приятного проживания: Wi-Fi, кухня, горячая вода, отопление</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎭</div>
+                <h3>Культура</h3>
+                <p>Познакомьтесь с алтайскими традициями через музеи и экскурсии</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>Доступные цены</h3>
+                <p>Прозрачное ценообразование без скрытых платежей</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container">
+        <h2>Остались вопросы?</h2>
+        <p>Позвоните нам или напишите — поможем с выбором и бронированием</p>
+        <a href="tel:79136945268" class="btn btn-primary btn-large">
+            <svg class="icon icon-phone" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            +7 (913) 694-52-68
+        </a>
+    </div>
+</section>

@@ -548,6 +548,7 @@ h1, h2, h3, h4 {
 /* ===== Calendar embed (iframe) ===== */
 .calendar-embed {
     max-width: 800px;
+    width: 100%;
     margin: 0 auto;
     aspect-ratio: 4 / 3;
     border-radius: var(--radius-lg);
@@ -714,7 +715,7 @@ h1, h2, h3, h4 {
     }
 
     .place-booking {
-        padding: 1rem;
+        padding: 0.5rem;
     }
 
     .calendar-embed {

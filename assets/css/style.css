@@ -545,6 +545,22 @@ h1, h2, h3, h4 {
     margin: 0 auto;
 }
 
+/* ===== Calendar embed (iframe) ===== */
+.calendar-embed {
+    max-width: 800px;
+    margin: 0 auto;
+    aspect-ratio: 4 / 3;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.calendar-embed iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
 /* ===== Map ===== */
 .place-map {
     margin-bottom: 2rem;
@@ -699,6 +715,10 @@ h1, h2, h3, h4 {
 
     .place-booking {
         padding: 1rem;
+    }
+
+    .calendar-embed {
+        aspect-ratio: 3 / 4;
     }
 }
 

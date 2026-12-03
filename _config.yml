@@ -10,7 +10,7 @@ locale: ru_RU
 markdown: kramdown
 
 # Google Calendar ID
-google_calendar_id: "746b149feef264760c560cc29e24fdab0998f0b236990a5620a4524ec76f328@group.calendar.google.com"
+google_calendar_id: "NzQ2YjE0OWZlZWYyNjQ3NjBjNTYwY2MyOWUyNGZkZmFiMDk5OGYwYjIzNjk5MGE1NjIwYTQ1MjRlYzc2ZjMyOEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t@group.calendar.google.com"
 
 # Sass settings
 sass:

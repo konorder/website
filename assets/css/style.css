@@ -719,6 +719,9 @@ h1, h2, h3, h4 {
 
     .calendar-embed {
         aspect-ratio: 3 / 4;
+        margin-left: -1.5rem;
+        margin-right: -1.5rem;
+        border-radius: 0;
     }
 }
 

@@ -1,7 +1,8 @@
 # Jekyll configuration for guest houses site
 title: "Конор дер"
 description: "Посуточная аренда гостевых домов и экскурсии по с. Акташ"
-baseurl: "/website"
+#baseurl: "/website"
+baseurl: ""
 url: ""
 timezone: Asia/Novosibirsk
 locale: ru_RU

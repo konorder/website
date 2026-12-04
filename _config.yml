@@ -1,5 +1,5 @@
 # Jekyll configuration for guest houses site
-title: "Гостевые дома и достопримечательности"
+title: "Конор дер"
 description: "Посуточная аренда гостевых домов и экскурсии по с. Акташ"
 baseurl: "/website"
 url: ""
@@ -8,9 +8,6 @@ locale: ru_RU
 
 # Build settings
 markdown: kramdown
-
-# Google Calendar ID
-google_calendar_id: "746b149feef264760c560cc29e24fdfab0998f0b236990a5620a4524ec76f328@group.calendar.google.com"
 
 
 # Sass settings

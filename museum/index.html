@@ -2,16 +2,33 @@
 layout: default
 title: Музей сувениров и национальной алтайской одежды
 handle: museum
-address: "с. Акташ, усадьба семьи Оминых, Республика Алтай Улаганский район"
+address: "с. Акташ, ул.Парковая д.25"
 phone: "+7 (913) 692-88-76"
 phone_clean: "79136928876"
-map_embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2212.0!2d86.9868!3d49.2995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x42def2c1a0b2b0b1%3A0x2c3c1b1c1b1c1b1c!2sAktash%2C+Ultra+St%2C+25%2C+Aktash%2C+Ulagan+District%2C+Altai+Republic%2C+649516!5e0!3m2!1sru!2sru!4v1700000000000!5m2!1sru!2sru"
-photos: []
-hero_image: ""
+description: "В Акташе супруги Омины — Сергей Танышевич и Любовь Андреевна — годами собирали экспозицию, чтобы сохранить алтайский быт и украшения для детей, земляков и гостей, интересующихся культурой региона. Для Акташа, где русских больше, чем алтайцев, это особенно важно: как заметила Любовь Андреевна, «национальное (алтайское) стало теряться».
+<br><br>
+Основу выставки составляют работы самой семьи: Сергей Танышевич с молодости занимается резьбой по дереву, сегодня чаще — по рогу и кости; Любовь Андреевна шьёт национальные костюмы. Музей также приобретает изделия других мастеров и художников Горного Алтая — Мергена Нонова, Александра Щербакова и других, а земляки-алтайцы нередко передают сюда родовые реликвии: посуду, украшения.
+<br><br>
+Среди экспонатов — резные сувениры из кости и дерева: верблюд, лев, барс, птицы, олени, а также грифон, образ которого найден в Пазырыкских курганах и повторяется в орнаментах на деревянных поверхностях. Много изображений лошади — скульптуры, картины, выразительная чеканка с всадниками. Значительную часть выставки занимают поделки из рогов оленя, яка и козерога: настенные панно, подставки для ручек, рога для вина с резьбой.
+<br><br>
+Отдельный раздел — коллекция минералов, где выделяются крупные друзы горного хрусталя; здесь же настоящий коралл (подарок друга-моряка), экзотические ракушки и раковины каури.
+<br><br>
+С каури связана важная деталь алтайского костюма — девичьи накосные украшения. Раньше девочки-алтайки носили несколько косичек, каждую украшали: в 8 лет дарили «шымырак», в 14 — «шанкы», богато отделанные бисером, бусинами и парными раковинами каури (символ плодородия). Накосники служили и своеобразным «паспортом»: по числу звеньев с каури определяли возраст. Сегодня такие украшения увидишь разве что на национальных праздниках.
+<br><br>
+Завершает экспозицию национальная алтайская одежда: чегедек, верхняя одежда, традиционные головные уборы и обувь."
+map_embed: "https://maps.google.com/maps?q=%D0%B0%D0%BA%D1%82%D0%B0%D1%88+%D0%BF%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F+25&t=&z=13&ie=UTF8&iwloc=&output=embed"
+photos:
+  - "/museum/images/museum_15.jpg"
+  - "/museum/images/museum_16.jpg"
+  - "/museum/images/museum_17.jpg"
+  - "/museum/images/museum_18.jpg"
+  - "/museum/images/museum_20.jpg"
+  - "/museum/images/museum_21.jpg"  
+hero_image: "/museum/images/museum_14.jpg"
 ---
 
 <section class="place-hero">
-    <div class="place-hero-bg" style="background-image: url('{{ page.hero_image | relative_url | default: '/assets/images/default-hero.jpg' | relative_url }}');"></div>
+    <div class="place-hero-bg" style="background-image: url('{{ page.hero_image | relative_url }}');"></div>
     <div class="place-hero-overlay"></div>
     <div class="place-hero-content">
         <h1>{{ page.title }}</h1>
@@ -19,9 +36,9 @@ hero_image: ""
             <svg class="icon icon-location" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             {{ page.address }}
         </p>
-        <a href="tel:{{ page.phone_clean }}" class="place-hero-phone">
+        Договориться о времени посещения музея <a href="tel:{{ page.phone_clean }}" class="place-hero-phone">
             <svg class="icon icon-phone" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            {{ page.phone }}
+            {{ page.phone }} 
         </a>
     </div>
 </section>
@@ -32,12 +49,25 @@ hero_image: ""
             {{ page.description }}
         </div>
 
+        {% if page.photos and page.photos.size > 0 %}
+        <div class="place-gallery" id="gallery">
+            <!--<h2>Фотографии</h2> -->
+            <div class="gallery-grid">
+                {% for img in page.photos %}
+                <a href="{{ img | relative_url }}" data-fancybox="gallery" data-caption="{{ page.title }} — фото {{ forloop.index }}">
+                    <img src="{{ img | relative_url }}" alt="{{ page.title }} — фото {{ forloop.index }}" loading="lazy">
+                </a>
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
+
 
         <div class="place-map" id="map">
-            <h2>Как добраться</h2>
+<!--            <h2>Как добраться</h2>  -->
             <div class="map-container">
                 <iframe
-                    src="{{ page.map_embed | default: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2206.7!2d87.0!3d49.3!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s49.3!4v1234567890' }}"
+                    src="{{ page.map_embed }}"
                     width="100%"
                     height="450"
                     style="border:0;"

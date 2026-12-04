@@ -443,7 +443,6 @@ h1, h2, h3, h4 {
 }
 
 .place-description {
-    max-width: 800px;
     font-size: 1.05rem;
     line-height: 1.8;
     margin-bottom: 3rem;

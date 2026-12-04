@@ -668,7 +668,8 @@ h1, h2, h3, h4 {
         z-index: 999;
     }
 
-    .nav-list.open {
+    .site-nav.open .nav-list,
+	.nav-list.open {
         display: flex;
     }
 
